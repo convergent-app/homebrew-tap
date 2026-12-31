@@ -2,28 +2,28 @@
 class Vertex < Formula
   desc "Spec-driven development for teams working with AI coding agents"
   homepage "https://github.com/convergent-app/homebrew-tap"
-  version "0.47.0"
+  version "0.48.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.47.0/vertex-aarch64-apple-darwin.tar.xz"
-      sha256 "e29932592e1b742514644a1f2cb28fa3693bbd5b05a48343ba156b49ba26219f"
+      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.48.0/vertex-aarch64-apple-darwin.tar.xz"
+      sha256 "ef8b16f20bab48f1b2f7eb1b26753264cb40f11a753585826daf6068e007c8e6"
     end
     on_intel do
-      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.47.0/vertex-x86_64-apple-darwin.tar.xz"
-      sha256 "61357c2a6063ae807b6ab26d231e1e45a816916730d7ad2e3a44464697f3c257"
+      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.48.0/vertex-x86_64-apple-darwin.tar.xz"
+      sha256 "ad5c413e95cf836775067a221f423e0fb8f42a65784b8a24bf3ac3e81a29a2d7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.47.0/vertex-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "af424a4cdefa1e2fbdbd9cac572482e14f679b272971f7733003decc0bbf535a"
+      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.48.0/vertex-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7f3aa6cf3b6663358646e3b362983ab91457e38b4972a3bd444d8d9593e43c6d"
     end
     on_intel do
-      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.47.0/vertex-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "00d8d31cf726ddab6b6af9e3a507b350103a21ad5fe2050d379ffe0631afef1a"
+      url "https://github.com/convergent-app/homebrew-tap/releases/download/vertex-v0.48.0/vertex-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2bf519daa13bd6ae79b914c5bc4993f4a95647c7f1466836c0a25b8f99cbd35b"
     end
   end
 
